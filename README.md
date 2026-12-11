@@ -4,7 +4,7 @@ Computer Science M.S. student at **Northwestern University** (`Sep 2026 – Jun 
 Previously B.A. in Mathematical Sciences (Data Analytics, CS minor) at Wenzhou-Kean University (`3.822/4.00`, Magna Cum Laude).
 Seeking U.S. Summer 2027 internships in applied AI, agent systems, forward-deployed engineering, ML, and software engineering.
 
-**[Portfolio & Case Studies](https://1235357.github.io/)** · **[8-Cell Jupyter RAG Lab (64 Docs · 48-Query Eval)](https://1235357.github.io/browser-rag/notebook.html)** · **[Local PDF/WebGPU Inspector](https://1235357.github.io/browser-rag/inspector.html)** · **[22 Engineering Blogs & 58 Diagrams](https://1235357.github.io/blog.html)** · **[LinkedIn](https://www.linkedin.com/in/tony-zhentong-ye/)** · **[Spartina Technology](https://github.com/Spartina-Technology)**
+**[Portfolio & Case Studies](https://1235357.github.io/)** · **[8-Cell Jupyter RAG Lab (64 Docs · 48-Query Eval)](https://1235357.github.io/browser-rag/notebook.html)** · **[Local PDF/WebGPU Inspector](https://1235357.github.io/browser-rag/inspector.html)** · **[22 Engineering Blogs & 81 Figures](https://1235357.github.io/blog.html)** · **[LinkedIn](https://www.linkedin.com/in/tony-zhentong-ye/)** · **[Spartina Technology](https://github.com/Spartina-Technology)**
 
 ---
 
@@ -26,6 +26,6 @@ Every system below pairs a **1-click portfolio case study / teaching blog** (wit
 
 ## Engineering Writing & Interactive Labs
 
-- **22 Engineering Blogs & 58 Editable Diagrams ([`blog.html`](https://1235357.github.io/blog.html)):** Covers the 10-chapter Anyscale-aligned RAG curriculum, heterogeneous local inference cutover ([`qwen-serving-cutover.html`](https://1235357.github.io/qwen-serving-cutover.html)), MCP security boundaries, and multimodal evaluation—all authored on a unified warm editorial layout with source `.drawio` files.
+- **22 Engineering Blogs & 81 Figures (74 Sunlit Paper SVGs + 7 Authentic Paper Figures) ([`blog.html`](https://1235357.github.io/blog.html)):** Covers the 10-chapter Anyscale-aligned RAG curriculum, heterogeneous local inference cutover ([`qwen-serving-cutover.html`](https://1235357.github.io/qwen-serving-cutover.html)), MCP security boundaries, and multimodal evaluation—all authored on a unified warm editorial layout with source `.drawio` files.
 - **Zero-Install Browser Verification:** Launch the **64-doc 8-cell Jupyter RAG Notebook** ([`browser-rag/notebook.html`](https://1235357.github.io/browser-rag/notebook.html)) directly in the browser to step through chunking, dense/BM25/RRF math, and abstention checks cell-by-cell (`Shift+Enter`), or inspect your own PDFs locally in [`browser-rag/inspector.html`](https://1235357.github.io/browser-rag/inspector.html).
 - **Repository Hygiene:** Public flagship systems live under [`1235357`](https://github.com/1235357) and [`Spartina-Technology`](https://github.com/Spartina-Technology) (`agent-continue`, `universal-email-mcp`, `weflow-harness`); historical undergraduate coursework and study forks remain archived read-only so active work stays easy to navigate.
