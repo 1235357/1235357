@@ -1,30 +1,27 @@
 # Zhentong (Tony) Ye
 
-Computer Science M.S. student at **Northwestern University** (`Sep 2026 – Jun 2028`), building inspectable AI systems — interactive browser computation labs, fail-closed agent control planes, heterogeneous local LLM serving, and evidence-grounded evaluation tooling.
-Previously B.A. in Mathematical Sciences (Data Analytics, CS minor) at Wenzhou-Kean University (`3.822/4.00`, Magna Cum Laude).
-Seeking U.S. Summer 2027 internships in applied AI, agent systems, forward-deployed engineering, ML, and software engineering.
+I build software that helps people trace mistakes in AI workflows. I’m a computer science master’s student at Northwestern University, graduating in June 2028. I’m looking for a **Summer 2027 US internship** in applied AI, software engineering, or forward deployed engineering.
 
-**[Portfolio (`晴纸` Gallery)](https://1235357.github.io/)** · **[Dynamic Mind-Map Atlas](https://1235357.github.io/atlas.html)** · **[Multi-System Glass-Box Lab](https://1235357.github.io/browser-rag/systems-lab.html)** · **[64-Doc Jupyter RAG Notebook](https://1235357.github.io/browser-rag/notebook.html)** · **[6-Pillar 31-Chapter Library (95 Figures)](https://1235357.github.io/blog.html)** · **[LinkedIn](https://www.linkedin.com/in/tony-zhentong-ye/)** · **[Spartina Technology](https://github.com/Spartina-Technology)**
+[Portfolio](https://1235357.github.io/) · [Engineering notes](https://1235357.github.io/blog.html) · [Project map](https://1235357.github.io/atlas.html) · [LinkedIn](https://www.linkedin.com/in/tony-zhentong-ye/)
 
----
+## Where did the browser task stop?
 
-## 6-Pillar Engineering Library & Selected Systems
+I created and maintain **Agent Continue**, a browser extension that schedules multi-step conversations. A Windows bridge connects browser tasks to local tools and remote machines over OpenSSH. The walkthrough traces a failed upgrade across those components.
 
-Every pillar below pairs a **multi-chapter teaching series** (`31` chapters and `95` visual figures: `88` crisp luminous `"晴纸"` Draw.io→SVG diagrams + `7` authentic OSEF/LLaVA-GI paper figures) with **interactive browser computation labs** and **public source repositories**:
+[Trace the upgrade](https://1235357.github.io/projects/agent-continue.html) · [Read the source](https://github.com/Spartina-Technology/agent-continue)
 
-| Pillar | System & Scope | Architecture & Verified Capabilities | Portfolio, Labs & Code |
-| :--- | :--- | :--- | :--- |
-| **1. Full-Spectrum RAG** | **Browser, RBAC & Financial Hybrid RAG** | **10-chapter Anyscale-aligned RAG curriculum** spanning `bge-m3` 4-tier SQL RBAC pre-filtering before RRF (`k=60`), 4-scope lossless context ledgers, precondition-gated primary-source RAG, and an **8-cell interactive Jupyter RAG Notebook** (`64` docs, `1,200+` chunks, `48`-query eval) + client-side PDF.js/WebGPU inspector. | [Jupyter RAG Lab](https://1235357.github.io/browser-rag/notebook.html) · [PDF Inspector](https://1235357.github.io/browser-rag/inspector.html) · [10-Ch Series](https://1235357.github.io/01-two-lifecycles.html) · [Repo](https://github.com/1235357/nvidia-financial-rag) |
-| **2. Multi-Agent Ops** | **WeFlow-Harness `v6.5.0` & LoopForge** *(foundation by Yingda Yu & contributors)* | **4-chapter series**: zero-dependency Python multi-agent harness, 4-tier SQL RBAC + context ledger, `34→11` RoleToolPruner & AST merge gates, deterministic `0`-token SOP gates, SQLite WAL single-lease claim, zero-clobber Next.js staging swap, and dual-OS CI. | [Multi-System Lab](https://1235357.github.io/browser-rag/systems-lab.html) · [Teaching Series](https://1235357.github.io/blog-weflow-harness.html) · [Live Lab](https://1235357.github.io/weflow-harness/) · [Repo](https://github.com/Spartina-Technology/weflow-harness) |
-| **3. Heterogeneous Serving** | **Strata 24GB + 250GB MoE Serving** *(co-developed with Yingda Yu)* | **3-chapter series**: serving `125B-A6B` class MoE models on a single `24 GB` GPU + `250 GiB` DDR5 host (`262,144` context) via adaptive dynamic expert residency swapping, INT8 KV + `32 GiB` prefix cache, 4-token MTP speculative decoding, vision sidecar, and dual-node hot-standby failover. | [Strata Simulator](https://1235357.github.io/browser-rag/systems-lab.html) · [Cutover & Serving](https://1235357.github.io/qwen-serving-cutover.html) · [Brief](https://1235357.github.io/projects/heterogeneous-systems.html) |
-| **4. Browser-to-Cluster Bridge** | **Agent Continue `v5.9.1`** | **3-chapter series**: first-principles 4-layer Windows–Linux derivation, Chrome MV3 multi-turn scheduler + Native Host & SSH Tunnel bridge, **26-tool (`18+8`)** unified MCP security gate, OAuth 2.1 HTTPS relay parity, `L1–L6` reboot recovery ladder, and `<5s` bounded self-test. | [Showcase](https://1235357.github.io/agent-continue.html) · [Teaching Series](https://1235357.github.io/agent-continue-blog.html) · [Repo](https://github.com/Spartina-Technology/agent-continue) · [`v5.9.1`](https://github.com/Spartina-Technology/agent-continue/releases/tag/v5.9.1) |
-| **5. Fail-Closed Email MCP** | **Universal Email MCP (`9+27` Tools)** | **3-chapter series**: provider-agnostic TypeScript dual-transport MCP server (`9` local stdio tools on `node:sqlite` + `27` cloud Streamable HTTP tools on isolated Vercel + Neon), 3-gate out-of-band human approval + SHA-256 single-use draft binding, OAuth 2.1 (`PKCE S256`), and **`323/323` Vitest** CI suite. | [SHA-256 Gate Lab](https://1235357.github.io/browser-rag/systems-lab.html) · [Teaching Series](https://1235357.github.io/blog-universal-email-mcp.html) · [Repo](https://github.com/Spartina-Technology/universal-email-mcp) |
-| **6. Multimodal & Evaluation Research** | **OSEF (`arXiv:2607.29401v3`), LLaVA-GI, CS 496, Zebra, DebateEngine & ReviewReceipt** | **8 deep walkthroughs**: first-author omni-modal procedure planning (`+2.40 to +6.79 pp` compatible-mass decoding on NIV/CrossTask/COIN with `7` authentic paper figures), endoscopic grounding (`LLaVA-GI`), 3-valued precondition-gated docs (`CS 496`), SHA-256-pinned TechDocs audit (`Zebra`), anonymized `CIS`/SARIF critique (`DebateEngine`), order-masked blind ballots (`ReviewReceipt`), causal walk-forward serverless (`NewsPulse`), and zero-dep LaTeX diagnostics (`v4.7.5`). | [Mind-Map Atlas](https://1235357.github.io/atlas.html) · [OSEF](https://1235357.github.io/blog-osef-video-evidence.html) · [CS 496](https://1235357.github.io/blog-cs496-evidence-agent.html) · [DebateEngine](https://1235357.github.io/blog-debate-engine.html) · [ReviewReceipt](https://1235357.github.io/blog-reviewreceipt-blind.html) |
+## Which records can an assistant use?
 
----
+For **WeFlow-Harness**, I built the public browser lab and cross-platform checks on the foundation developed by Yingda Yu and contributors. Try changing the allowed conversation in the lab. A strong keyword match can disappear when the user lacks permission to read that conversation.
 
-## Interactive Navigation & Zero-Install Verification
+[Try the access check](https://1235357.github.io/browser-rag/systems-lab.html#sl-cell-rbac) · [Compare project hints and permissions](https://1235357.github.io/blog-weflow-09-project-hint-and-scope.html)
 
-- **Dynamic Mind-Map Atlas ([`atlas.html`](https://1235357.github.io/atlas.html)):** Explore all **6 pillars, 31 chapters, 95 visual figures, and 4 interactive computation labs** in one interactive node-link graph—toggle cross-project engineering problem edges and jump directly to any chapter or lab.
-- **Multi-System Glass-Box Computation Workbench ([`systems-lab.html`](https://1235357.github.io/browser-rag/systems-lab.html) & [`notebook.html`](https://1235357.github.io/browser-rag/notebook.html)):** Step through intermediate calculations cell-by-cell (`Shift+Enter`) in the browser with zero installs: 4-tier SQL RBAC pre-filter vs. post-filter leakage, 64-doc Hybrid BM25/Dense RRF, Strata 24GB+250GB MoE expert/KV/MTP budgets, `34→11` RoleToolPruner + SHA-256 draft tamper gates, and OSEF Compatible-Mass interval lattices.
-- **Repository Hygiene:** Active flagship systems live under [`1235357`](https://github.com/1235357) and [`Spartina-Technology`](https://github.com/Spartina-Technology) (`agent-continue`, `universal-email-mcp`, `weflow-harness`); historical undergraduate coursework and study forks remain archived read-only.
+## How do you verify an answer?
+
+- **Financial RAG** — I built the Python index and browser lab. Follow a number back to the [source table, units, and reporting period](https://1235357.github.io/projects/financial-rag.html).
+- **Northwestern Forge × Zebra** — I helped evaluate developer questions and present our findings. Our team reviewed 54 public forum cases. A separate documentation audit verified nine findings. [Check which manual applies](https://1235357.github.io/projects/zebra-techdocs.html).
+- **OSEF** — My first-author preprint studies how to predict a sequence of actions and locate the supporting video interval. [Read the paper walkthrough](https://1235357.github.io/projects/osef-video-evidence.html).
+
+## More engineering work
+
+[Agent interface at Artisk](https://1235357.github.io/projects/artisk-agent-product.html) · [Local model serving](https://1235357.github.io/projects/heterogeneous-systems.html) · [Email tool safeguards](https://1235357.github.io/blog-universal-email-mcp.html) · [Search project notes](https://1235357.github.io/browser-rag/notebook.html?collection=project_sources#cell-retrieval)
