@@ -1,6 +1,6 @@
 # Zhentong (Tony) Ye
 
-I build software that helps people trace mistakes in AI workflows. I’m a computer science master’s student at Northwestern University, graduating in June 2028. I’m looking for a **Summer 2027 US internship** in applied AI, software engineering, or forward deployed engineering.
+I build software that helps people trace mistakes in AI workflows. I’m a computer science master’s student at Northwestern University, expecting to graduate in June 2028. I’m looking for a **Summer 2027 US internship** in applied AI, software engineering, or forward deployed engineering.
 
 [Portfolio](https://1235357.github.io/) · [Engineering notes](https://1235357.github.io/blog.html) · [Project map](https://1235357.github.io/atlas.html) · [LinkedIn](https://www.linkedin.com/in/tony-zhentong-ye/)
 
