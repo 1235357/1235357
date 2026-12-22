@@ -1,27 +1,14 @@
 # Zhentong (Tony) Ye
 
-I build software that helps people trace mistakes in AI workflows. I’m a computer science master’s student at Northwestern University, expecting to graduate in June 2028. I’m looking for a **Summer 2027 US internship** in applied AI, software engineering, or forward deployed engineering.
+I build tools that help people resume interrupted AI tasks and check answers against the original documents. I’m studying computer science at Northwestern University (MS expected June 2028) and looking for a **Summer 2027 internship in the US**.
 
-[Portfolio](https://1235357.github.io/) · [Engineering notes](https://1235357.github.io/blog.html) · [Project map](https://1235357.github.io/atlas.html) · [LinkedIn](https://www.linkedin.com/in/tony-zhentong-ye/)
+[Portfolio](https://1235357.github.io/) · [Engineering notes](https://1235357.github.io/agent-delivery-handbook/notes/) · [LinkedIn](https://www.linkedin.com/in/tony-zhentong-ye/)
 
-## Where did the browser task stop?
+## Selected work
 
-I created and maintain **Agent Continue**, a browser extension that schedules multi-step conversations. A Windows bridge connects browser tasks to local tools and remote machines over OpenSSH. The walkthrough traces a failed upgrade across those components.
+- **[Agent Continue](https://1235357.github.io/projects/agent-continue.html)** · I created and maintain a browser extension that schedules conversations across multiple steps. A Windows bridge lets those tasks reach local tools and remote machines. [Source code](https://github.com/Spartina-Technology/agent-continue)
+- **[WeFlow-Harness](https://1235357.github.io/projects/weflow-harness.html)** · I built a browser lab and cross-platform checks on top of work by Yingda Yu and contributors. [Change who can read a conversation](https://1235357.github.io/browser-rag/systems-lab.html#sl-cell-rbac) and watch the search results change.
+- **[Financial RAG](https://1235357.github.io/projects/financial-rag.html)** · I built a Python index and a browser lab that let readers trace a number back to the row, year and unit in a financial report.
+- **[Northwestern Forge × Zebra](https://1235357.github.io/projects/zebra-techdocs.html)** · Our team reviewed 54 public forum cases. I helped evaluate developer questions and present the findings.
 
-[Trace the upgrade](https://1235357.github.io/projects/agent-continue.html) · [Read the source](https://github.com/Spartina-Technology/agent-continue)
-
-## Which records can an assistant use?
-
-For **WeFlow-Harness**, I built the public browser lab and cross-platform checks on the foundation developed by Yingda Yu and contributors. Try changing the allowed conversation in the lab. A strong keyword match can disappear when the user lacks permission to read that conversation.
-
-[Try the access check](https://1235357.github.io/browser-rag/systems-lab.html#sl-cell-rbac) · [Compare project hints and permissions](https://1235357.github.io/blog-weflow-09-project-hint-and-scope.html)
-
-## How do you verify an answer?
-
-- **Financial RAG** — I built the Python index and browser lab. Follow a number back to the [source table, units, and reporting period](https://1235357.github.io/projects/financial-rag.html).
-- **Northwestern Forge × Zebra** — I helped evaluate developer questions and present our findings. Our team reviewed 54 public forum cases. A separate documentation audit verified nine findings. [Check which manual applies](https://1235357.github.io/projects/zebra-techdocs.html).
-- **OSEF** — My first-author preprint studies how to predict a sequence of actions and locate the supporting video interval. [Read the paper walkthrough](https://1235357.github.io/projects/osef-video-evidence.html).
-
-## More engineering work
-
-[Agent interface at Artisk](https://1235357.github.io/projects/artisk-agent-product.html) · [Local model serving](https://1235357.github.io/projects/heterogeneous-systems.html) · [Email tool safeguards](https://1235357.github.io/blog-universal-email-mcp.html) · [Search project notes](https://1235357.github.io/browser-rag/notebook.html?collection=project_sources#cell-retrieval)
+My first-author [OSEF preprint](https://1235357.github.io/projects/osef-video-evidence.html) explores how a model can predict a sequence of actions and point to the part of a video that supports its prediction.
