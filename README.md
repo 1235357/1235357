@@ -1,14 +1,16 @@
 # Zhentong (Tony) Ye
 
-I build tools that help people resume interrupted AI tasks and check answers against the original documents. I’m studying computer science at Northwestern University (MS expected June 2028) and looking for a **Summer 2027 internship in the US**.
+I build AI agent applications and forward-deployed workflows end to end, from retrieval, permissions, and runtime diagnostics to the React, TypeScript, and 3D WebGL interfaces people use to inspect and trust them. MS in Computer Science at Northwestern University (expected June 2028), seeking a **Summer 2027 internship in the US** (Applied AI, Forward Deployed Engineering, or Frontend/Full-Stack).
 
 [Portfolio](https://1235357.github.io/) · [Engineering notes](https://1235357.github.io/agent-delivery-handbook/notes/) · [Case lab](https://1235357.github.io/agent-delivery-handbook/cases.html) · [LinkedIn](https://www.linkedin.com/in/tony-zhentong-ye/)
 
 ## Selected work
 
-- **[Agent Continue](https://1235357.github.io/projects/agent-continue.html)** · I created and maintain a browser extension that schedules conversations across multiple steps. A Windows bridge lets those tasks reach local tools and remote machines, and six checks pinpoint where a command stopped. [Source code](https://github.com/Spartina-Technology/agent-continue)
-- **[WeFlow-Harness](https://1235357.github.io/projects/weflow-harness.html)** · I built a browser lab and cross-platform checks on top of work by Yingda Yu and contributors. [Change who can read a conversation](https://1235357.github.io/browser-rag/systems-lab.html#sl-cell-rbac) and watch the search results change.
-- **[Financial RAG](https://1235357.github.io/projects/financial-rag.html)** · I built a Python index and a browser lab that let readers trace a number back to the row, year and unit in a financial report.
-- **[Northwestern Forge × Zebra](https://1235357.github.io/projects/zebra-techdocs.html)** · Our team reviewed 54 public forum cases. I helped evaluate developer questions and present the findings.
+- **[Agent Continue](https://1235357.github.io/projects/agent-continue.html)** · Created and maintain a Manifest V3 browser extension, Windows OpenSSH bridge, and L1–L6 self-test that pinpoint where a multi-step agent command stopped. [Source code](https://github.com/Spartina-Technology/agent-continue)
+- **[WeFlow-Harness](https://1235357.github.io/projects/weflow-harness.html)** · Built role-scoped SQLite RBAC retrieval checks, AST merge gates, and a five-stage browser lab on top of WeFlow by Yingda Yu and contributors. [Try the RBAC lab](https://1235357.github.io/browser-rag/systems-lab.html#sl-cell-rbac)
+- **[Financial RAG](https://1235357.github.io/projects/financial-rag.html)** · Built a Python retrieval API and WebGPU PDF inspector that traces every figure back to its exact page, column year, and UTF-16 span.
+- **[Spartina Studio](https://1235357.github.io/projects/spartina-studio.html)** · Contributed 3D PBR lighting, soft contact shadows, parametric camera-rim mold details, smooth rotation, and separate viewer-vs-mold regression checks alongside Yingda Yu and the Spartina Technology team. [Live 3D studio](https://studio.spartina.tech/customize)
+- **[Artisk Inc.](https://1235357.github.io/projects/artisk-agent-product.html)** · Summer 2026 software engineering intern: built four React/TypeScript specialist views passing structured case history across handoffs, plus 41 architecture and citation checks with the team.
+- **[Northwestern Forge × Zebra](https://1235357.github.io/projects/zebra-techdocs.html)** · Reviewed 54 developer forum cases and verified nine TechDocs findings with our Forge team, followed by an independent [CS 496 version-aware evidence gate](https://1235357.github.io/projects/cs496-support-evidence-gate.html).
 
-My first-author [OSEF preprint](https://1235357.github.io/projects/osef-video-evidence.html) explores how a model can predict a sequence of actions and point to the part of a video that supports its prediction.
+First-author research: **[OSEF (arXiv:2607.29401v3)](https://1235357.github.io/projects/osef-video-evidence.html)** combines overlapping video clips for cross-video procedure planning and audits timestamp-binning sensitivity.
