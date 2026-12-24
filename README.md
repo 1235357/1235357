@@ -1,10 +1,12 @@
 # Zhentong (Tony) Ye
 
-AI agents are easy to demo and hard to trust when permissions, citations, or long multi-step runs break quietly. I build agent applications and browser tools end to end—pairing retrieval, access controls, and step-by-step checks with React, TypeScript, and 3D WebGL interfaces that let users inspect what happened. I am an MS in Computer Science student at Northwestern University (expected June 2028), seeking a **Summer 2027 US internship** in Applied AI, Forward Deployed Engineering, or Frontend/Full-Stack.
+I build AI applications and the interfaces people use to check them. In [Agent Continue](https://1235357.github.io/#agent-continue), you can trace where a command stopped. In my [financial report reader](https://1235357.github.io/#nvidia-rag), you can follow a number back to its row and year.
+
+I study computer science at Northwestern University (MS, June 2028). I'm looking for a **Summer 2027 US internship** in applied AI, full-stack development or forward deployed engineering.
 
 [Visual Résumé](https://1235357.github.io/) · [3D Knowledge Universe](https://1235357.github.io/#universe) · [51-Chapter Engineering Notes](https://1235357.github.io/agent-delivery-handbook/notes/) · [7 Case Labs](https://1235357.github.io/agent-delivery-handbook/cases.html) · [LinkedIn](https://www.linkedin.com/in/tony-zhentong-ye/)
 
-## Six flagship systems
+## Selected work
 
 - **[Agent Continue](https://1235357.github.io/projects/agent-continue.html)** · Long browser agent sessions stall mid-task and hide which hop failed. I created and maintain a cross-browser extension for ChatGPT (including OpenAI Your Dot), Gemini, and Claude plus a Windows/Linux SSH and MCP bridge with a six-step health check (`L1–L6`) that separates HTTP `403`, `423`, and SSH errors. [Docs & Overview](https://spartina-technology.github.io/agent-continue/) · [Releases](https://github.com/Spartina-Technology/agent-continue/releases)
 - **[WeFlow-Harness](https://1235357.github.io/projects/weflow-harness.html)** · Search over team chat archives can leak private rooms if permissions are checked too late. Built on Apache-2.0 WeFlow by Yingda Yu and Spartina contributors, I added SQLite role-based access filtering before ranking, syntax-tree merge checks for code edits, and a five-stage browser sandbox. [5-Stage Lab](https://1235357.github.io/weflow-harness/)
