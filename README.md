@@ -10,11 +10,11 @@ I build AI agents that work across browsers, team chats and local tools. I’m a
 
 A browser says it’s connected. The command never reaches Linux. I started Agent Continue and worked with coding agents on its Windows bridge and [multi-chat scheduler](https://github.com/Spartina-Technology/agent-continue/blob/v6.3.0/tests/task-pool-tests.mjs). [See where a command stopped](https://spartina-technology.github.io/agent-continue/).
 
-**[WeFlow Harness](https://1235357.github.io/projects/weflow-harness.html) · A self-hosted AI assistant for team documents**
+**[WeFlow Harness](https://1235357.github.io/projects/weflow-harness.html) · A self-hosted agent for team chats**
 
-A customer arrives a day early. Did the assistant get the date wrong, or did the notice change? [Compare the saved answer with a fresh search](https://1235357.github.io/weflow-harness/pickup.html). I worked on access checks and reply recovery in [WeFlow Harness for Linux](https://github.com/1235357/weflow-harness/releases/tag/self-host-v1.0.0).
+“Find the cut we reviewed.” The newest file is v3, but the team reviewed v2. I worked with coding agents on access checks and reply recovery so teammates can keep following a job in the original chat. [Trace the request in the Linux console](https://1235357.github.io/weflow-harness/team.html) using sample records.
 
-Grass uses this design in private team chats. If the connection drops, would a second attempt send the same message twice? [Compare three receipts](https://1235357.github.io/projects/weflow-harness.html#deployment-replay) using sample data.
+In the private deployment, Grass follows the conversation in WeChat and Forge tracks the work. If a worker finishes while the connection is down, [which receipt tells you it’s safe to stop waiting?](https://1235357.github.io/projects/weflow-harness.html#deployment-replay) [Run WeFlow Harness on one Linux host](https://github.com/1235357/weflow-harness/blob/main/DEPLOY.md).
 
 **[Qwen Tool Controller](https://1235357.github.io/projects/qwen-tool-call-controller.html) · Check the model’s choice**
 
