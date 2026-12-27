@@ -10,11 +10,11 @@ I build AI agents that work across browsers, team chats and local tools. I’m a
 
 A browser says it’s connected. The command never reaches Linux. I started Agent Continue and worked with coding agents on its Windows bridge and [multi-chat scheduler](https://github.com/Spartina-Technology/agent-continue/blob/v6.3.0/tests/task-pool-tests.mjs). [See where a command stopped](https://spartina-technology.github.io/agent-continue/).
 
-**[WeFlow Harness](https://1235357.github.io/projects/weflow-harness.html) · Build a team assistant on your own server**
+**[WeFlow Harness](https://1235357.github.io/projects/weflow-harness.html) · A self-hosted AI assistant for team documents**
 
-A customer and a salesperson ask about the same order. Only one should see the cost sheet. I worked on which records the agent can search. [Switch roles in the lab](https://1235357.github.io/weflow-harness/lab/index.html?stage=search#stage-switcher) or [deploy the open-source harness on Linux](https://github.com/1235357/weflow-harness/blob/main/DEPLOY.md).
+I worked on what an agent can read and how to recover a reply after a disconnect. [Run it on one Linux server](https://github.com/1235357/weflow-harness/releases/tag/self-host-v1.0.0). When a pickup notice changes from Thursday to Friday, you can [retrieve the old answer or ask for the latest date](https://github.com/1235357/weflow-harness/blob/main/docs/LOCAL-INBOX.md).
 
-Grass is a private deployment of this design. When a connection drops mid-reply, should the agent send the message again? [Compare three receipts](https://1235357.github.io/projects/weflow-harness.html#deployment-replay) in a replay with synthetic messages.
+Grass uses this design in private team chats. If the connection drops, would a second attempt send the same message twice? [Compare three receipts](https://1235357.github.io/projects/weflow-harness.html#deployment-replay) using sample data.
 
 **[Qwen Tool Controller](https://1235357.github.io/projects/qwen-tool-call-controller.html) · Check the model’s choice**
 
