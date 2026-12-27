@@ -6,6 +6,10 @@ I build AI agents that work across browsers, team chats and local tools. I’m a
 
 ## Follow an agent at work
 
+**[Grass](https://1235357.github.io/projects/grass.html) · Did my reply go through?**
+
+I’m building a WeChat agent for teams. A dropped connection can make a successful reply look like a failed one. I worked with coding agents to replay that moment. [Change the receipt](https://1235357.github.io/projects/grass.html#lab-title) to see why the agent should wait before trying again. Grass is in private beta. The demo uses synthetic messages.
+
 **[Agent Continue](https://1235357.github.io/projects/agent-continue.html) · Run a tool across machines**
 
 A browser says it’s connected. The command never reaches Linux. I started Agent Continue and worked with coding agents on its Windows bridge and [multi-chat scheduler](https://github.com/Spartina-Technology/agent-continue/blob/v6.3.0/tests/task-pool-tests.mjs). [See where a command stopped](https://spartina-technology.github.io/agent-continue/).
