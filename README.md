@@ -12,7 +12,7 @@ A browser says it’s connected. The command never reaches Linux. I started Agen
 
 **[WeFlow Harness](https://1235357.github.io/projects/weflow-harness.html) · A self-hosted AI assistant for team documents**
 
-I worked on what an agent can read and how to recover a reply after a disconnect. [Run it on one Linux server](https://github.com/1235357/weflow-harness/releases/tag/self-host-v1.0.0). When a pickup notice changes from Thursday to Friday, you can [retrieve the old answer or ask for the latest date](https://github.com/1235357/weflow-harness/blob/main/docs/LOCAL-INBOX.md).
+A customer arrives a day early. Did the assistant get the date wrong, or did the notice change? [Compare the saved answer with a fresh search](https://1235357.github.io/weflow-harness/pickup.html). I worked on access checks and reply recovery in [WeFlow Harness for Linux](https://github.com/1235357/weflow-harness/releases/tag/self-host-v1.0.0).
 
 Grass uses this design in private team chats. If the connection drops, would a second attempt send the same message twice? [Compare three receipts](https://1235357.github.io/projects/weflow-harness.html#deployment-replay) using sample data.
 
