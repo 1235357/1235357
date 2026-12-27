@@ -14,7 +14,7 @@ A browser says it’s connected. The command never reaches Linux. I started Agen
 
 “Find the cut we reviewed.” The newest file is v3, but the team reviewed v2. I worked with coding agents on access checks and reply recovery so teammates can keep following a job in the original chat. [Trace the request in the Linux console](https://1235357.github.io/weflow-harness/team.html) using sample records.
 
-In the private deployment, Grass follows the conversation in WeChat and Forge tracks the work. If a worker finishes while the connection is down, [which receipt tells you it’s safe to stop waiting?](https://1235357.github.io/projects/weflow-harness.html#deployment-replay) [Run WeFlow Harness on one Linux host](https://github.com/1235357/weflow-harness/blob/main/DEPLOY.md).
+In our private deployment, Grass follows the conversation in WeChat and Forge tracks the work. What happens after a disconnect? [Sort six messages into one brief](https://1235357.github.io/weflow-harness/reconnect.html), [check which receipt belongs to the reply](https://1235357.github.io/projects/weflow-harness.html#deployment-replay) or [run the open-source version on Linux](https://github.com/1235357/weflow-harness).
 
 **[Qwen Tool Controller](https://1235357.github.io/projects/qwen-tool-call-controller.html) · Check the model’s choice**
 
