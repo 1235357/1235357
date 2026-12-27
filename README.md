@@ -12,9 +12,9 @@ A browser says it’s connected. The command never reaches Linux. I started Agen
 
 **[WeFlow Harness](https://1235357.github.io/projects/weflow-harness.html) · Build a team assistant on your own server**
 
-A customer and a salesperson ask about the same order. Only one should see the cost sheet. I worked on which records the agent can search. [Switch roles in the lab](https://1235357.github.io/weflow-harness/lab/index.html?stage=search#stage-switcher) or [run the open-source harness](https://github.com/1235357/weflow-harness).
+A customer and a salesperson ask about the same order. Only one should see the cost sheet. I worked on which records the agent can search. [Switch roles in the lab](https://1235357.github.io/weflow-harness/lab/index.html?stage=search#stage-switcher) or [deploy the open-source harness on Linux](https://github.com/1235357/weflow-harness/blob/main/DEPLOY.md).
 
-Grass is a private deployment of this design. When a connection drops mid-reply, should the agent send the message again? [Compare three receipts](https://1235357.github.io/projects/grass.html) in a replay with synthetic messages.
+Grass is a private deployment of this design. When a connection drops mid-reply, should the agent send the message again? [Compare three receipts](https://1235357.github.io/projects/weflow-harness.html#deployment-replay) in a replay with synthetic messages.
 
 **[Qwen Tool Controller](https://1235357.github.io/projects/qwen-tool-call-controller.html) · Check the model’s choice**
 
