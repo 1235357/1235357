@@ -6,17 +6,15 @@ I build AI agents that work across browsers, team chats and local tools. I’m a
 
 ## Follow an agent at work
 
-**[Grass](https://1235357.github.io/projects/grass.html) · Did my reply go through?**
-
-I’m building a WeChat agent for teams. A dropped connection can make a successful reply look like a failed one. I worked with coding agents to replay that moment. [Change the receipt](https://1235357.github.io/projects/grass.html#lab-title) to see why the agent should wait before trying again. Grass is in private beta. The demo uses synthetic messages.
-
 **[Agent Continue](https://1235357.github.io/projects/agent-continue.html) · Run a tool across machines**
 
 A browser says it’s connected. The command never reaches Linux. I started Agent Continue and worked with coding agents on its Windows bridge and [multi-chat scheduler](https://github.com/Spartina-Technology/agent-continue/blob/v6.3.0/tests/task-pool-tests.mjs). [See where a command stopped](https://spartina-technology.github.io/agent-continue/).
 
-**[WeFlow](https://1235357.github.io/projects/weflow-harness.html) · Decide what an agent can read**
+**[WeFlow Harness](https://1235357.github.io/projects/weflow-harness.html) · Build a team assistant on your own server**
 
-A customer and a salesperson ask the same question. I worked on how the assistant limits its search to the right conversations and built a [browser demo](https://1235357.github.io/weflow-harness/) where you can switch roles.
+A customer and a salesperson ask about the same order. Only one should see the cost sheet. I worked on which records the agent can search. [Switch roles in the lab](https://1235357.github.io/weflow-harness/lab/index.html?stage=search#stage-switcher) or [run the open-source harness](https://github.com/1235357/weflow-harness).
+
+Grass is a private deployment of this design. When a connection drops mid-reply, should the agent send the message again? [Compare three receipts](https://1235357.github.io/projects/grass.html) in a replay with synthetic messages.
 
 **[Qwen Tool Controller](https://1235357.github.io/projects/qwen-tool-call-controller.html) · Check the model’s choice**
 
