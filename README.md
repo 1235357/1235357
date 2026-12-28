@@ -1,31 +1,21 @@
 # Tony Ye · AI agents
 
-I build AI agents that work across browsers, team chats and local tools. I’m a computer science master’s student at Northwestern, looking for a **Summer 2027 engineering internship in the US**.
+I’m a computer science master’s student at Northwestern, looking for a **Summer 2027 engineering internship in the US**. I build tools for agents that work across browsers, team chats and local computers.
 
-[Explore my projects](https://1235357.github.io/) · [Engineering notes](https://1235357.github.io/agent-delivery-handbook/notes/) · [LinkedIn](https://www.linkedin.com/in/tony-zhentong-ye/)
+[Project map](https://1235357.github.io/) · [Engineering Notes](https://1235357.github.io/agent-delivery-handbook/notes/) · [LinkedIn](https://www.linkedin.com/in/tony-zhentong-ye/)
 
-## Follow an agent at work
+## The tool ran. Why was the bill wrong?
 
-**[Agent Continue](https://1235357.github.io/projects/agent-continue.html) · Run a tool across machines**
+In one of my [Qwen controller tests](https://1235357.github.io/#qwen-tool-call-controller), the model charged a fee once per order. The fee applied to every item. A one-item order would have passed either way.
 
-A browser says it’s connected. The command never reaches Linux. I started Agent Continue and worked with coding agents on its Windows bridge and [multi-chat scheduler](https://github.com/Spartina-Technology/agent-continue/blob/v6.3.0/tests/task-pool-tests.mjs). [See where a command stopped](https://spartina-technology.github.io/agent-continue/).
+[![Qwen2.5-3B passed 0 of 7 original tasks unaided, 7 of the same 7 with tools and a controller, then 7 of 10 new tasks. The three incorrect answers had no tool errors.](assets/qwen-results.svg)](https://1235357.github.io/projects/qwen-tool-call-controller.html)
 
-**[WeFlow Harness](https://1235357.github.io/projects/weflow-harness.html) · A self-hosted agent for team chats**
+I kept the model fixed and changed the Python tools and controller together. One pass was a correct refusal. [See the task-by-task results](https://1235357.github.io/projects/qwen-tool-call-controller.html#case-state-2) · [Read the calculation](https://1235357.github.io/agent-delivery-handbook/notes/qwen-serving-cutover.html#worked-trace-frozen-qwen25-3b-0-7-7-7)
 
-“Find the cut we reviewed.” The newest file is v3, but the team reviewed v2. I worked with coding agents on access checks and reply recovery so teammates can keep following a job in the original chat. [Trace the request in the Linux console](https://1235357.github.io/weflow-harness/team.html) using sample records.
+## Two experiments you can try in a browser
 
-In our private deployment, Grass follows the conversation in WeChat and Forge tracks the work. What happens after a disconnect? [Sort six messages into one brief](https://1235357.github.io/weflow-harness/reconnect.html), [check which receipt belongs to the reply](https://1235357.github.io/projects/weflow-harness.html#deployment-replay) or [run the open-source version on Linux](https://github.com/1235357/weflow-harness).
+**[Agent Continue](https://spartina-technology.github.io/agent-continue/)** · The browser says “connected,” but Linux has no result. [Trace the command](https://1235357.github.io/#agent-continue). I started the project and worked with coding agents on the Windows bridge and [multi-chat scheduler](https://github.com/Spartina-Technology/agent-continue/blob/main/tests/task-pool-tests.mjs).
 
-**[Qwen Tool Controller](https://1235357.github.io/projects/qwen-tool-call-controller.html) · Check the model’s choice**
+**[WeFlow Harness](https://github.com/1235357/weflow-harness)** · The newest file is v3. The team reviewed v2. [Find the reviewed file](https://1235357.github.io/weflow-harness/team.html) or [rebuild a brief after a disconnect](https://1235357.github.io/weflow-harness/reconnect.html). I worked with coding agents on chat permissions and reply recovery. The demos use sample records.
 
-I built a Python controller to catch invalid calls before a tool runs. With the model held fixed, the controller passed all seven original tasks. Three of ten new tasks still failed.
-
-**[DebateEngine](https://1235357.github.io/debate-engine/) · Keep the objection**
-
-I co-developed a review system that preserves a dissenting agent’s reasoning alongside the verdict. I built [ReviewReceipt](https://1235357.github.io/projects/debate-engine.html#reviewreceipt-blind) to see whether two reviewers still prefer the same answer when it changes places.
-
-## From a user’s question to a working product
-
-At [Artisk](https://1235357.github.io/projects/artisk-agent-product.html), I built four React and TypeScript views that share one case history. When a specialist takes over, the customer can pick up where they left off.
-
-[Trace a financial answer to its source](https://1235357.github.io/projects/financial-rag.html) · [See why a support agent asks for a software version](https://1235357.github.io/projects/cs496-support-evidence-gate.html)
+I also co-developed [DebateEngine](https://1235357.github.io/debate-engine/). During my [Artisk internship](https://1235357.github.io/projects/artisk-agent-product.html), I built four React and TypeScript views around one case history.
