@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="systems-overview" name="Shipped Agent Systems">
+    <mxGraphModel dx="1160" dy="720" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1160" pageHeight="720" background="#F7F5F0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdr_title" value="&lt;b&gt;Where My Agent Tools Sit Between User Interfaces and Models&lt;/b&gt;" style="role=header;fillColor=none;strokeColor=none;fontSize=21;fontColor=#1B1E23;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="30" y="16" width="1100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_sub" value="Shipped systems across browser automation, team chat permissions, cited retrieval, 3D commerce, and GPU serving." style="role=header;fillColor=none;strokeColor=none;fontSize=13;fontColor=#525B6B;align=left;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="30" y="48" width="1100" height="22" as="geometry" />
+        </mxCell>
+
+        <mxCell id="zone_edge" value="&lt;b&gt;1 · Browser &amp; Chat Surfaces&lt;/b&gt;" style="container=1;rounded=1;fillColor=#EEF4FF;strokeColor=#93C5FD;strokeWidth=1.5;fontSize=15;fontColor=#1E3A8A;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" vertex="1" parent="1">
+          <mxGeometry x="30" y="84" width="346" height="572" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_gate" value="&lt;b&gt;2 · Evidence &amp; Policy Gates&lt;/b&gt;" style="container=1;rounded=1;fillColor=#FEF9E7;strokeColor=#FDE047;strokeWidth=1.5;fontSize=15;fontColor=#854D0E;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" vertex="1" parent="1">
+          <mxGeometry x="407" y="84" width="346" height="572" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_serve" value="&lt;b&gt;3 · 3D WebGL &amp; GPU Serving&lt;/b&gt;" style="container=1;rounded=1;fillColor=#ECFDF3;strokeColor=#86EFAC;strokeWidth=1.5;fontSize=15;fontColor=#166534;align=left;verticalAlign=top;spacingTop=10;spacingLeft=14;" vertex="1" parent="1">
+          <mxGeometry x="784" y="84" width="346" height="572" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c1" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Agent Continue v6.8.3&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;MV3 scheduler: 8 tabs, 3 slots&lt;br&gt;26-tool Bridge + SSH supervisor&lt;br&gt;L1-L6 self-test &amp; 403/423 pause&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#1D4ED8;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_edge">
+          <mxGeometry x="16" y="50" width="314" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="b01" value="01" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#1D4ED8;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_edge">
+          <mxGeometry x="298" y="38" width="26" height="26" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c2" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;WeFlow Harness &amp; Grass&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Team chat case IDs + 4-scope ACL&lt;br&gt;Paste-readback mismatch guard&lt;br&gt;34 MCP tools (11 read, 23 write)&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#1D4ED8;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_edge">
+          <mxGeometry x="16" y="226" width="314" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="b02" value="02" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#1D4ED8;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_edge">
+          <mxGeometry x="298" y="214" width="26" height="26" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c3" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Artisk Specialist Views&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;4 React + TypeScript role views&lt;br&gt;Shared structured case history&lt;br&gt;41 architecture &amp; cite checks&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#4338CA;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_edge">
+          <mxGeometry x="16" y="402" width="314" height="150" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c4" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Financial RAG &amp; PDF Lab&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;0.78 cosine + WebGPU PDF spans&lt;br&gt;Same-row fiscal metric matcher&lt;br&gt;75.84% vs 83.69% margin rows&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#CA8A04;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_gate">
+          <mxGeometry x="16" y="50" width="314" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="b03" value="03" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#CA8A04;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_gate">
+          <mxGeometry x="298" y="38" width="26" height="26" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c5" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Zebra v1.2.0 &amp; CS 496 Gate&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;54 forum cases, 9 doc findings&lt;br&gt;Kleene gate: ASK / STOP / CITE&lt;br&gt;665 tests + offline receipts&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#EA580C;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_gate">
+          <mxGeometry x="16" y="226" width="314" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="b04" value="04" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#EA580C;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_gate">
+          <mxGeometry x="298" y="214" width="26" height="26" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c6" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Email MCP &amp; DebateEngine&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;SHA-256 token + rolling 7d cap&lt;br&gt;Quorum vs readable review gate&lt;br&gt;Minority dissent &amp; CIS metric&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#B91C1C;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_gate">
+          <mxGeometry x="16" y="402" width="314" height="150" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c7" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;Spartina Studio 3D &amp; V16&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Three.js PBR &amp; camera-rim molds&lt;br&gt;6-market BigInt display pricing&lt;br&gt;1,620 tests + 2-way order audit&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#15803D;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_serve">
+          <mxGeometry x="16" y="50" width="314" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="b05" value="05" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#15803D;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_serve">
+          <mxGeometry x="298" y="38" width="26" height="26" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c8" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;OSEF Video Pooling (arXiv v3)&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Audited 11 video benchmarks&lt;br&gt;Compatible-Mass: +2.40..+6.79 pp&lt;br&gt;16-bin +2.40 vs raw -3.10 flip&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#15803D;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_serve">
+          <mxGeometry x="16" y="226" width="314" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="b06" value="06" style="ellipse=1;aspect=fixed;stepBadge=1;fillColor=#15803D;strokeColor=#FFFDF9;strokeWidth=2;fontSize=12;fontColor=#FFFDF9;fontStyle=1;" vertex="1" parent="zone_serve">
+          <mxGeometry x="298" y="214" width="26" height="26" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c9" value="&lt;b&gt;&lt;font color='#1B1E23' style='font-size:15px'&gt;125B MoE Strata Serving&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;font color='#2E3440' style='font-size:13px'&gt;Hot router/attn in 24 GB VRAM&lt;br&gt;Cold experts in 250 GiB DDR5&lt;br&gt;8-bit KV cache · 262K context&lt;/font&gt;" style="rounded=1;fillColor=#FFFDF9;strokeColor=#D6D1C4;strokeWidth=1.4;accentColor=#15803D;fontSize=13;fontColor=#2E3440;align=left;verticalAlign=top;spacingTop=11;spacingLeft=16;" vertex="1" parent="zone_serve">
+          <mxGeometry x="16" y="402" width="314" height="150" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1D4ED8;strokeWidth=2;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="c1" target="c4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#CA8A04;strokeWidth=2;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="c2" target="c5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e36" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#4338CA;strokeWidth=2;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="c3" target="c6"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e47" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#15803D;strokeWidth=2;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="c4" target="c7"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e58" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#15803D;strokeWidth=2;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="c5" target="c8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e69" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#15803D;strokeWidth=2;exitX=1.0;exitY=0.5;entryX=0.0;entryY=0.5;" edge="1" parent="1" source="c6" target="c9"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="ftr_legend" value="Every system exposes an offline Python or browser replay so reviewers can verify the gate without live credentials." style="role=footer;rounded=1;fillColor=#EFECE4;strokeColor=#D6D1C4;fontSize=13;fontColor=#525B6B;align=left;verticalAlign=middle;spacingLeft=14;" vertex="1" parent="1">
+          <mxGeometry x="30" y="672" width="1100" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
