@@ -1,27 +1,35 @@
-# Tony Ye · AI agents
+# Tony Ye · I build AI agents.
 
-I’m an MS in Computer Science student at Northwestern University (expected June 2028), seeking a **Summer 2027 US engineering internship**. I build runtime gates, retrieval pipelines, and React / TypeScript / WebGL interfaces for AI agents across browsers, team chats, and local machines.
+I’m a computer science master’s student at Northwestern, looking for a **Summer 2027 engineering internship in the US**. I work on the parts of an agent that decide what it can read, which tools it can use and how someone can check the result.
 
-[Portfolio](https://1235357.github.io/) · [3D Project Map](https://1235357.github.io/#universe) · [Engineering Notes](https://1235357.github.io/agent-delivery-handbook/notes/) · [LinkedIn](https://www.linkedin.com/in/tony-zhentong-ye/)
+[Portfolio](https://1235357.github.io/) · [Project map](https://1235357.github.io/#universe) · [Engineering notes](https://1235357.github.io/agent-delivery-handbook/notes/) · [LinkedIn](https://www.linkedin.com/in/tony-zhentong-ye/)
 
-## The tool ran. Why was the bill wrong?
+## Python ran without an error. Where did the extra $10 come from?
 
-In one of my [Qwen controller tests](https://1235357.github.io/#qwen-tool-call-controller), the model charged a per-item fee once per order. A single-item test case would have passed either way.
+In one of my Qwen experiments, the model deducted a cost once per row, even when a row represented several items. [Try it with three books](https://1235357.github.io/projects/qwen-tool-call-controller.html#printing-cost). Sell each for $12 and pay $5 to print each copy. The faulty formula shows $31. Counting all three printing charges leaves $21. With one book, the bug disappears.
 
-[![Qwen2.5-3B passed 0 of 7 original tasks unaided, 7 of the same 7 with tools and a controller, then 7 of 10 new tasks. The three incorrect answers had no tool errors.](assets/qwen-results.svg)](https://1235357.github.io/projects/qwen-tool-call-controller.html)
+[![Qwen2.5-3B passed 0 of 7 tasks with prompting alone, 7 of the same 7 with tools and a controller, then 7 of 10 additional tasks.](assets/qwen-results.svg)](https://1235357.github.io/projects/qwen-tool-call-controller.html)
 
-Keeping `Qwen2.5-3B` frozen and changing the Python tools and controller together raised the original suite from `0/7` to `7/7` (including one required refusal), then `7/10` on held-out tasks. [Task-by-task trace](https://1235357.github.io/projects/qwen-tool-call-controller.html#case-state-2) · [Calculation note](https://1235357.github.io/agent-delivery-handbook/notes/qwen-serving-cutover.html#worked-trace-frozen-qwen25-3b-0-7-7-7)
+I kept the model fixed and added Python tools and a controller together. One of the original tasks required a refusal. On the new set, every missed case ran without a tool error. [Follow the calculation](https://1235357.github.io/agent-delivery-handbook/notes/qwen-serving-cutover.html#cost-breakdown) · [See the ten-task run](https://1235357.github.io/projects/qwen-tool-call-controller.html#case-state-2)
 
-## Shipped systems & browser replays
+## Two places where I’d start debugging
 
-[![Nine shipped systems spanning browser and chat surfaces, deterministic evidence and policy gates, and 3D WebGL, video, and heterogeneous GPU serving.](assets/systems-overview.svg)](https://1235357.github.io/)
+**[Agent Continue](https://spartina-technology.github.io/agent-continue/)** · I built the browser scheduler and Windows bridge with coding agents. If a chat stalls, I check whether the scheduler picked it, then look for the request on Windows. [Trace a command](https://1235357.github.io/projects/agent-continue.html) · [Verify a file read](https://spartina-technology.github.io/agent-continue/#ac-steps-title)
 
-*Editable diagram: [`assets/systems-overview.drawio`](assets/systems-overview.drawio).*
+**[WeFlow Harness](https://github.com/1235357/weflow-harness)** · I worked on room permissions and search. When the same question gets two answers, I check which messages each person could retrieve before ranking. [Change the reader](https://1235357.github.io/projects/weflow-harness.html) · [Reopen a team task](https://1235357.github.io/weflow-harness/team.html)
 
-- **[Agent Continue v6.8.3](https://spartina-technology.github.io/agent-continue/)** · Manifest V3 scheduler (`8` tabs, `3` concurrent slots, `1.2s` same-origin gap) + `26`-tool Windows Bridge with self-healing OpenSSH supervision and L1–L6 diagnostics (`403` stale key vs `423` pause). [Case study](https://1235357.github.io/projects/agent-continue.html) · [Releases](https://github.com/Spartina-Technology/agent-continue/releases)
-- **[WeFlow Harness](https://github.com/1235357/weflow-harness)** · Team-chat case handoff with 4-scope RBAC before ranking, pre-send paste-readback checks, and `34` MCP tools (`11` pure-read). [Team console](https://1235357.github.io/weflow-harness/team.html) · [Restart replay](https://1235357.github.io/weflow-harness/reconnect.html)
-- **[Financial RAG](https://github.com/1235357/nvidia-financial-rag)** · Python `EvidenceService` + WebGPU PDF inspector matching generated figures to same-row fiscal columns and denominators (`75.84%` GAAP vs `83.69%` non-GAAP). [PDF lab](https://1235357.github.io/browser-rag/inspector.html) · [RAG notebook](https://1235357.github.io/browser-rag/notebook.html)
-- **[Northwestern Forge × Zebra v1.2.0](https://1235357.github.io/projects/zebra-techdocs.html)** · `54` forum cases and `9` verified TechDocs findings with our Forge team, paired with my [CS 496 Kleene precondition gate](https://github.com/1235357/cs496-evidence-agent) (`ASK` / `STOP` / `CITE`, `665` stdlib tests).
-- **[Spartina Studio](https://1235357.github.io/projects/spartina-studio.html)** · With Yingda Yu and Spartina contributors: Three.js PBR lighting, contact shadows, and camera-rim molds (`PRs #97–#99`), 6-market `BigInt` display pricing (`1,620` tests), and two-way order reconciliation. [Live 3D studio](https://studio.spartina.tech/customize)
-- **[OSEF · arXiv v3](https://1235357.github.io/projects/osef-video-evidence.html)** · First-author video temporal grounding study (`arXiv:2607.29401v3`) across `11` benchmarks (`+2.40` to `+6.79` pp via Compatible-Mass pooling; `+2.40` pp under 16-bin rounding vs `−3.10` pp on raw timestamps).
-- **More in orbit:** [125B MoE Strata Serving](https://1235357.github.io/projects/heterogeneous-systems.html) (`24 GB` VRAM + `250 GiB` DDR5, `262K` 8-bit KV context) · [Universal Email MCP](https://github.com/Spartina-Technology/universal-email-mcp) · [DebateEngine Lab](https://1235357.github.io/debate-engine/) · [Artisk Internship](https://1235357.github.io/projects/artisk-agent-product.html) · [CPU & Cloud Scheduler Lab](https://1235357.github.io/Interactive-Visual-Scheduler-Simulator/)
+[![Nine examples. Check data access and source columns, trace the action, then compare the result with an independent record.](assets/systems-overview.svg)](https://1235357.github.io/#universe)
+
+[Editable diagram](assets/systems-overview.drawio) · [Change the memory budget](https://1235357.github.io/browser-rag/systems-lab.html#sl-cell-strata) · [Compare two reviews](https://1235357.github.io/debate-engine/) · [Check a fiscal year](https://1235357.github.io/browser-rag/inspector.html)
+
+<details>
+<summary>Interfaces, technical documentation and video research</summary>
+
+- [Artisk](https://1235357.github.io/projects/artisk-agent-product.html) · I built four React and TypeScript views so each specialist could open the same case history.
+- [Spartina Studio](https://1235357.github.io/projects/spartina-studio.html) · I adjusted the lighting and geometry around a phone case’s camera opening. [Turn the case](https://studio.spartina.tech/customize) to see how the reflection moves.
+- [Northwestern Forge × Zebra](https://1235357.github.io/projects/zebra-techdocs.html) · Our team reviewed 54 forum questions and separately verified nine documentation issues. In a [separate course project](https://github.com/1235357/cs496-evidence-agent), I explored when a support assistant should ask for a missing fact.
+- [OSEF](https://1235357.github.io/projects/osef-video-evidence.html) · In my first-author video study, I rescored 333 fixed NIV predictions. Pooling gained 2.40 percentage points with 16 time bins and lost 3.10 with exact timestamps.
+
+[Universal Email MCP](https://github.com/Spartina-Technology/universal-email-mcp) · [Scheduling simulator](https://1235357.github.io/Interactive-Visual-Scheduler-Simulator/) · [RAG notebook](https://1235357.github.io/browser-rag/notebook.html)
+
+</details>
