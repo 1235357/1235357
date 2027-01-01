@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="258" viewBox="0 0 740 258" role="img" aria-labelledby="title desc">
+  <title id="title">Can this browser read the file?</title>
+  <desc id="desc">A green badge confirms that the Windows bridge answered a health check. An old key or a human pause stops the request before the file tool. On success the browser receives the file text.</desc>
+  <rect width="740" height="258" rx="14" fill="#faf9f5"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#1c2a40">
+    <text x="24" y="34" font-size="22" font-weight="700">Connected. Can this browser read a file?</text>
+    <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M158 147H249m-7-6 7 6-7 6M394 147H420V84H452m-7-6 7 6-7 6M420 147H452m-7-6 7 6-7 6M420 147V210H452m-7-6 7 6-7 6" stroke="#42546e"/>
+      <rect x="24" y="91" width="134" height="110" rx="9" fill="#fff" stroke="#526575"/>
+      <path d="M24 113H158M35 102h2m5 0h2m5 0h2" stroke="#526575"/>
+      <rect x="251" y="91" width="143" height="110" rx="9" fill="#e5eafa" stroke="#123d96"/>
+      <path d="M322 105l14 6v9q0 12-14 18-14-6-14-18v-9zM315 120l5 5 9-10" stroke="#123d96"/>
+      <rect x="455" y="57" width="263" height="54" rx="9" fill="#f9e8df" stroke="none"/>
+      <rect x="455" y="120" width="263" height="54" rx="9" fill="#fcf0d2" stroke="none"/>
+      <rect x="455" y="183" width="263" height="54" rx="9" fill="#e1f2e9" stroke="none"/>
+      <path d="M477 76l16 16m0-16-16 16" stroke="#993e22" stroke-width="4"/>
+      <path d="M480 139v16m10-16v16" stroke="#825515" stroke-width="5"/>
+      <path d="M475 210l7 7 14-16" stroke="#155e4a" stroke-width="4"/>
+    </g>
+    <g text-anchor="middle" font-size="17">
+      <text x="91" y="141" font-weight="700">Browser</text>
+      <circle cx="43" cy="161" r="5" fill="#155e4a"/>
+      <text x="100" y="167" fill="#155e4a">Connected</text>
+      <text x="91" y="188" font-size="14">Health check</text>
+      <text x="204" y="135" font-size="15">Read file</text>
+      <text x="322" y="163" font-weight="700">Windows</text>
+      <text x="322" y="183">bridge</text>
+    </g>
+    <g font-size="17">
+      <text x="510" y="79" font-weight="700">403 · Old key</text>
+      <text x="510" y="100">Check the pairing.</text>
+      <text x="510" y="142" font-weight="700">423 · Human pause</text>
+      <text x="510" y="163">Keep tools paused.</text>
+      <text x="510" y="205" font-weight="700">Allowed read</text>
+      <text x="510" y="226">Check the returned text.</text>
+    </g>
+  </g>
+</svg>
